@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the article below."
+title: "Caco-2 permeability from simple functional-group counts: code and curated dataset"
+type: software
+authors:
+  - family-names: Javed
+    given-names: Muhammad Iqbal
+    affiliation: "School of Applied Sciences, University of Huddersfield"
+    email: muhammadiqbal.javed@hud.ac.uk
+  - family-names: Waters
+    given-names: Laura
+    affiliation: "School of Applied Sciences, University of Huddersfield"
+  - family-names: Cooke
+    given-names: David
+    affiliation: "School of Applied Sciences, University of Huddersfield"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Predicting Caco-2 Permeability from Simple Functional-Group Counts: Validation and Comparison with Conventional Molecular Descriptors"
+  authors:
+    - family-names: Javed
+      given-names: Muhammad Iqbal
+    - family-names: Waters
+      given-names: Laura
+    - family-names: Cooke
+      given-names: David
+  journal: "European Journal of Pharmaceutical Sciences"
+  year: 2026
+  # doi: add the article DOI once assigned

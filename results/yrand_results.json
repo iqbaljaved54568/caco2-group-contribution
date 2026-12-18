@@ -1,0 +1,49 @@
+{
+  "n_perms": 200,
+  "random_state": 42,
+  "n_compounds": 134,
+  "pool_size": 34,
+  "n_descriptors": 12,
+  "observed_q2": 0.6929418975880423,
+  "alpha_model_A": 5.5908101825122225,
+  "selected": [
+    "secondary_OH",
+    "primary_amine",
+    "n_COOH",
+    "phenol_OH",
+    "n_sulfonam",
+    "amide",
+    "primary_OH",
+    "secondary_amine",
+    "tertiary_OH",
+    "tertiary_amine",
+    "amine_ar",
+    "n_halogen"
+  ],
+  "anchors_reproduced": true,
+  "fixed_descriptor": {
+    "mean": -0.13994801056060738,
+    "sd": 0.07219480610305731,
+    "max": 0.027885432198722748,
+    "threshold": 0.07663640774856456,
+    "sd_margin": 11.53670122695126,
+    "n_exceeding": 0
+  },
+  "selection_aware_alpha_retuned": {
+    "mean": 0.04096326604227505,
+    "sd": 0.045484228281992105,
+    "max": 0.22426051247621293,
+    "threshold": 0.17741595088825135,
+    "sd_margin": 14.334169363139342,
+    "n_exceeding": 0
+  },
+  "selection_aware_alpha_fixed": {
+    "mean": 0.032681471392572894,
+    "sd": 0.051507004460452026,
+    "max": 0.2241728289875239,
+    "threshold": 0.18720248477392898,
+    "sd_margin": 12.818847322065269,
+    "n_exceeding": 0
+  },
+  "rdkit_version": "2026.09.3"
+}

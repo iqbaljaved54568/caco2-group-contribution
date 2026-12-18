@@ -1,0 +1,11 @@
+# Pinned to the versions under which the reported results were produced.
+# The twelve descriptor counts are identical under rdkit 2026.9.1, 2026.9.2
+# and 2026.9.3; 2026.9.2 is the version shown in HIA_Final.ipynb's outputs.
+rdkit==2026.9.2
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+openpyxl
